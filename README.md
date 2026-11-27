@@ -52,6 +52,7 @@ Details will be added once the fixes are deployed.
 | 2026-11 | Updater grants on a price provider remain in place after the provider's ownership is transferred. | By design. The new owner can revoke them |
 | 2026-11 | A multi-hop quote path may visit the same pool more than once. | By design |
 | 2026-11 | The factory's cap on `bidAskRefAsymmetryX8` applies at pool creation only, and a value of `type(uint16).max` disables the check. | By design. Documented in the factory |
+| 2026-11 | On chains with conditional price updates, a price provider can read oracle feeds it does not need, which can cause updates for those feeds to be included on-chain without a corresponding swap. The feed's updater bears the gas cost. | Known. No user or LP funds at risk |
 
 ### Web, app and API
 
