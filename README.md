@@ -8,6 +8,7 @@ Security audit reports and known-issue documents for the Metric OMM smart contra
 | 2026-07-06 | [Collaborative Audit Report](sherlock/2026.07.06%20-%20Final%20-%20Metric%20Collaborative%20Audit%20Report%201783346590.pdf) |
 | 2026-09-15 | [Public Bug Bounty Audit Contest Report](sherlock/2026.09.15%20-%20Final%20-%20Metric%20Public%20Bug%20Bounty%20Audit%20Contest%20Report%201789468517.pdf) |
 | 2026-10-10 | [Collaborative Audit Report](sherlock/2026.10.10%20-%20Final%20-%20Metric%20Collaborative%20Audit%20Report%201791595461.pdf) |
+| 2026-12-10 | [Collaborative Audit Report](sherlock/2026.12.10%20-%20Final%20-%20Metric%20Collaborative%20Audit%20Report%201796930951.pdf) |
 
 ## Zellic
 | Date | Report |
@@ -52,6 +53,7 @@ Details will be added once the fixes are deployed.
 | 2026-11 | Updater grants on a price provider remain in place after the provider's ownership is transferred. | By design. The new owner can revoke them |
 | 2026-11 | A multi-hop quote path may visit the same pool more than once. | By design |
 | 2026-11 | The factory's cap on `bidAskRefAsymmetryX8` applies at pool creation only, and a value of `type(uint16).max` disables the check. | By design. Documented in the factory |
+| 2026-12 | The deployed `PythOracle` pays a fixed 1 wei Pyth Lazer verification fee instead of reading the current fee. Fixed in code (Sherlock collaborative audit, December 2026 report, M-3). | Known. The fix applies when the contract is redeployed |
 | 2026-11 | On chains with conditional price updates, a price provider can read oracle feeds it does not need, which can cause updates for those feeds to be included on-chain without a corresponding swap. The feed's updater bears the gas cost. | Known. No user or LP funds at risk |
 
 ### Web, app and API
